@@ -11,7 +11,7 @@
     <artifactId>test-gateway</artifactId>
 
     <description>
-        test-gateway网关模块
+        test-gateway网关模块修改
     </description>
 
     <dependencies>
